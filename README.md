@@ -1,4 +1,5 @@
-## Hi there 👋
+## Merhaba 👋
+Ben Diş Hekimi Tuncay Dündar. Diş hekimliğinden yapay zekaya, web geliştirmeden kişisel verimlilik uygulamalarına kadar her alanda öğrenme sürecimi ve projelerimi GitHub’da paylaşıyorum.
 
 <!--
 **tuncaydundar/tuncaydundar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
